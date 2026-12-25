@@ -6,6 +6,8 @@ wire y;
 or_gate uut(a, b, y);
 
 initial begin
+    $dumpfile("or_gate.vcd");
+    $dumpvars(0,or_gate_tb);
     $monitor("a=%b b=%b y=%b", a, b, y);
 
     a=0; b=0;
